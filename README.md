@@ -1,4 +1,4 @@
-# Aprenda+ — catálogo de cursos em MongoDB
+# Aprenda+ catálogo de cursos em MongoDB
 
 Projeto da Atividade 02 (NoSQL). O repositório é `nosqllab/` e o código fica no pacote `mongo_cursos/`.
 
