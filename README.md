@@ -91,8 +91,3 @@ limite. Também seria ruim porque:
 - precisamos consultar as matrículas por aluno ("meus cursos") e em relatórios, o que é difícil
   quando elas ficam dentro de cada curso;
 - não dá para garantir com índice único que o mesmo aluno não se matricule duas vezes.
-
-## Referências
-
-- MONGODB INC. *MongoDB PyMongo Documentation*. Acesso em: 21 nov. 2026.
-- SADALAGE, Pramod J.; FOWLER, Martin. *NoSQL Essencial*. São Paulo: Novatec, 2013.
