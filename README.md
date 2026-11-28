@@ -48,8 +48,7 @@ python -m mongo_cursos.main
 São três coleções: `cursos`, `alunos` e `matriculas`.
 
 - **Módulos e instrutor embutidos no curso.** A página do curso sempre mostra módulos e
-  instrutor junto com o curso, então um único documento evita os 7 joins do modelo antigo.
-  O tamanho é pequeno e limitado (de 3 a 20 módulos com poucas aulas), muito abaixo do limite
+  instrutor junto com o curso. O tamanho é pequeno e limitado, muito abaixo do limite
   de 16 MB por documento. Como o esquema é flexível, cada curso pode ter uma quantidade
   diferente de módulos e campos opcionais, sem migração.
 - **Matrículas em coleção própria**, com `aluno_id` e `curso_id`. O número de matrículas por
@@ -85,17 +84,13 @@ O enunciado pede três relatórios sem defini-los. Foram feitos:
 
 Seria um erro quando o número de matrículas pode crescer muito, como em uma plataforma de
 cursos que cresceu rápido. O array só aumentaria e o documento do curso poderia chegar ao
-limite de 16 MB. Toda leitura da página do curso carregaria também milhares de matrículas que
-não são exibidas. Também seria ruim porque:
+limite. Também seria ruim porque:
 
 - as matrículas mudam com frequência (progresso, nota), e cada mudança reescreveria o
   documento do curso;
 - precisamos consultar as matrículas por aluno ("meus cursos") e em relatórios, o que é difícil
   quando elas ficam dentro de cada curso;
 - não dá para garantir com índice único que o mesmo aluno não se matricule duas vezes.
-
-Embutir só faria sentido com poucas matrículas, em quantidade limitada e sempre lidas junto
-com o curso.
 
 ## Referências
 
