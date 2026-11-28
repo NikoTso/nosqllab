@@ -29,9 +29,9 @@ $env:MONGO_DB="aprendamais"
 Depois, na pasta `nosqllab/`:
 
 ```bash
-python -m mongo_cursos.validacao   # mostra a rejeição de um curso com preço negativo
-python -m mongo_cursos.seed        # popula a base (pode rodar duas vezes sem duplicar)
-python -m mongo_cursos.main        # menu de terminal
+python -m mongo_cursos.validacao  
+python -m mongo_cursos.seed        
+python -m mongo_cursos.main        
 ```
 
 ## Arquivos
